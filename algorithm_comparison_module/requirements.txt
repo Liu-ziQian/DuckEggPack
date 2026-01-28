@@ -1,0 +1,9 @@
+tensorflow
+keras
+numpy<2.0
+PyQt5
+h5py
+Pillow
+matplotlib
+scikit-learn
+ultralytics

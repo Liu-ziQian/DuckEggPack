@@ -1,0 +1,48 @@
+2026-01-28 20:06:06.857347: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-01-28 20:06:06.857368: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-01-28 20:06:06.857954: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Traceback (most recent call last):
+  File "/home/lzq/Duck_Project/DuckEggPack-main/algorithm_comparison_module/model_training_gui/./run.py", line 30, in <module>
+    import keras as real_keras
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/__init__.py", line 3, in <module>
+    from keras import __internal__
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/__internal__/__init__.py", line 3, in <module>
+    from keras.__internal__ import backend
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/__internal__/backend/__init__.py", line 3, in <module>
+    from keras.src.backend import _initialize_variables as initialize_variables
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/__init__.py", line 21, in <module>
+    from keras.src import applications
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/applications/__init__.py", line 18, in <module>
+    from keras.src.applications.convnext import ConvNeXtBase
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/applications/convnext.py", line 28, in <module>
+    from keras.src import backend
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/backend/__init__.py", line 1, in <module>
+    from keras.src.backend.config import backend
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/backend/config.py", line 448, in <module>
+    set_nnx_enabled(_NNX_ENABLED)
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/backend/config.py", line 249, in set_nnx_enabled
+    from keras.src.backend.common import global_state
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/backend/common/__init__.py", line 2, in <module>
+    from keras.src.backend.common.dtypes import result_type
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/backend/common/dtypes.py", line 5, in <module>
+    from keras.src.backend.common.variables import standardize_dtype
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/backend/common/variables.py", line 11, in <module>
+    from keras.src.utils.module_utils import tensorflow as tf
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/utils/__init__.py", line 53, in <module>
+    from keras.src.utils.feature_space import FeatureSpace
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/utils/feature_space.py", line 20, in <module>
+    from keras.src.engine import base_layer
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/engine/base_layer.py", line 32, in <module>
+    from keras.src import constraints
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/constraints/__init__.py", line 4, in <module>
+    from keras.src.constraints.constraints import Constraint
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/constraints/constraints.py", line 2, in <module>
+    from keras.src import ops
+  File "/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/ops/__init__.py", line 5, in <module>
+    from keras.src.backend import cast
+ImportError: cannot import name 'cast' from partially initialized module 'keras.src.backend' (most likely due to a circular import) (/home/lzq/miniconda/envs/3.10/lib/python3.10/site-packages/keras/src/backend/__init__.py)
+
+ERROR conda.cli.main_run:execute(127): `conda run python ./run.py` failed. (See above for error)
+Added UNet path: /home/lzq/Duck_Project/DuckEggPack-main/algorithm_comparison_module/Pytorch-UNet-master
+Added SAM2 path: /home/lzq/Duck_Project/DuckEggPack-main/algorithm_comparison_module/sam2-main
+
